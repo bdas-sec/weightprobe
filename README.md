@@ -1,6 +1,7 @@
+> **This repository has moved to [github.com/OWASP/weightprobe](https://github.com/OWASP/weightprobe)**, where weightprobe continues as an OWASP project. This copy is archived. The PyPI package name is unchanged.
+
 # weightprobe
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25407878.svg)](https://doi.org/10.5281/zenodo.25407878)
 [![PyPI](https://img.shields.io/pypi/v/weightprobe)](https://pypi.org/project/weightprobe/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
@@ -248,13 +249,11 @@ Any single layer is evadable. The whole stack is hard.
 
 ## Citing weightprobe
 
-Archived on Zenodo. The DOI above is the **concept DOI**, which always resolves
-to the newest version. Cite that one unless you need to pin a specific release,
-in which case use the version DOI shown on that release's Zenodo record.
+This repository is archived. Cite the project at its new home:
 
 ```
-B. Das, "weightprobe: ingest-time supply-chain defence for AI artifacts",
-software, Apache-2.0, 2026. doi:10.5281/zenodo.25407878
+B. Das, "OWASP weightprobe: ingest-time supply-chain defence for AI artifacts",
+software, Apache-2.0, 2026. https://github.com/OWASP/weightprobe
 ```
 
 See [CITATION.cff](CITATION.cff), which GitHub reads for the "Cite this
